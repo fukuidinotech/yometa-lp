@@ -4,12 +4,13 @@
 
 iOS アプリ「よめた！」の公開サイト。**この repo は public 前提**（`fukuidinotech/yometa-lp`・GitHub Pages）。
 
-## 状態
-骨格だけ。ページはまだ無い。
+## 状態（2026-12-18）
+トップ・プライバシーポリシー・利用規約を8言語で置いた。**まだ push していない（GitHub に repo も無い）。**
 
-- プライバシーポリシー・利用規約は `/reviewing-legal` を通してから書く
-  （子ども向け・マイクを使う・月額課金。文面を先に置かない）
-- 紹介ページの文言は `/marketing-growth` が決める
+- 法務ページの正本は `ja/privacy.html` `ja/terms.html`（`/reviewing-legal`）。他言語は翻訳で、相違は日本語が優先
+- トップの文言は仮（機能を並べただけ）。`/marketing-growth` で詰める
+- 他言語は `/reviewing-l10n` をまだ通していない
+- favicon はアプリのアイコンが決まってから `tools/i18n.py` の `block_alt` に足す
 
 ## 作り（`~/work/apps/CLAUDE.md`「LP の作り」が正本）
 ```

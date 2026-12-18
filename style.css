@@ -1,0 +1,40 @@
+/* よめた！ の LP（全言語・全ページで共有）。色はアプリの docs/DESIGN.md から。外部の読み込みなし */
+:root {
+  --bg: #FFF4D6; --surface: #FFFFFF; --text: #3A2E1F; --sub: #6B5A45; --rule: #EADBB8; --accent: #C2610F; --played: #1F7F73;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #221A12; --surface: #2E241A; --text: #FFF4D6; --sub: #C9B79A; --rule: #4A3B2A; --accent: #F7A04A; --played: #5CC8B9; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0 20px 80px; background: var(--bg); color: var(--text);
+  font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", sans-serif;
+  font-size: 16px; line-height: 1.9;
+}
+main { max-width: 720px; margin: 0 auto; }
+/* 中国語・韓国語のページで漢字を日本の字形（ヒラギノ）で出さない */
+:lang(zh-Hans) body, body:lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+:lang(zh-Hant) body, body:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; }
+:lang(ko) body, body:lang(ko) { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+a { color: var(--accent); }
+.langbar { max-width: 720px; margin: 0 auto; padding: 14px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; font-size: 13px; }
+.langbar a { color: var(--sub); text-decoration: none; }
+.langbar a[aria-current="true"] { color: var(--text); font-weight: 600; }
+header { border-bottom: 1px solid var(--rule); padding: 32px 0 18px; margin-bottom: 32px; }
+.app-name { font-size: 12px; letter-spacing: .18em; color: var(--sub); margin: 0 0 8px; }
+h1 { font-size: 26px; font-weight: 700; margin: 0 0 8px; line-height: 1.4; }
+h2 { font-size: 18px; margin: 36px 0 8px; }
+.updated { font-size: 12px; color: var(--sub); margin: 0; }
+.i18n-note { font-size: 13px; color: var(--sub); border-left: 3px solid var(--rule); padding-left: 12px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; border-bottom: 1px solid var(--rule); padding: 8px 10px; vertical-align: top; }
+th { color: var(--sub); font-weight: 500; }
+/* トップページ */
+.lead { font-size: 18px; }
+.card { background: var(--surface); border-radius: 28px; padding: 20px 24px; margin: 16px 0; }
+.card h2 { margin-top: 0; color: var(--played); }
+.card p { margin: 0; }
+footer { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 20px; font-size: 13px; color: var(--sub); }
+footer p { margin: 6px 0; }
+footer a { color: var(--sub); }
