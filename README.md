@@ -4,8 +4,8 @@
 
 iOS アプリ「よめた！」の公開サイト。**この repo は public 前提**（`fukuidinotech/yometa-lp`・GitHub Pages）。
 
-## 状態（2026-12-18）
-トップ・プライバシーポリシー・利用規約を8言語で置いた。**まだ push していない（GitHub に repo も無い）。**
+## 状態（2026-12-23）
+トップ・プライバシーポリシー・利用規約を8言語で公開。
 
 - 法務ページの正本は `ja/privacy.html` `ja/terms.html`（`/reviewing-legal`）。他言語は翻訳で、相違は日本語が優先
 - トップの文言は仮（機能を並べただけ）。`/marketing-growth` で詰める
